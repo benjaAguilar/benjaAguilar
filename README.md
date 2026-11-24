@@ -22,10 +22,9 @@ Most of my work revolves around **TypeScript, Node.js, React, and PostgreSQL**. 
 Contributed support for Vim's `tildeop` option, including tests and compatibility with existing editing behavior.
 Working on an established open-source codebase was a great opportunity to navigate unfamiliar code, incorporate review feedback, and contribute a feature to a project used by other developers.
 
-### What's next?
+### Goal
 
 I'm looking for an opportunity to join a development team, contribute to real products, learn from experienced engineers, and keep growing as a developer.
-Outside of coding, I'm also a kitesurfer and instructor. 🌊
 
 **[Portfolio](https://colorcode.dev)** · **[Email](mailto:benjaaguilar02@gmail.com)**
 <!--
