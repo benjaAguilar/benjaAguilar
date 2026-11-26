@@ -26,7 +26,7 @@ Working on an established open-source codebase was a great opportunity to naviga
 
 I'm looking for an opportunity to join a development team, contribute to real products, learn from experienced engineers, and keep growing as a developer.
 
-**[Portfolio](https://colorcode.dev)** · **[Email](mailto:benjaaguilar02@gmail.com)**
+**[Portfolio](https://portfolio.colorcode.dev)** · **[Email](mailto:benjaaguilar02@gmail.com)**
 <!--
 **benjaAguilar/benjaAguilar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
